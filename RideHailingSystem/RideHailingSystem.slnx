@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="MatchingWorker/MatchingWorker.csproj" />
+  <Project Path="NotificationService/NotificationService.csproj" />
+  <Project Path="PassengerClient/PassengerClient.csproj" />
+  <Project Path="SharedContracts/SharedContracts.csproj" />
+  <Project Path="TripApi/TripApi.csproj" />
+</Solution>
